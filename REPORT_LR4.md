@@ -49,8 +49,8 @@ Pull Request (PR) — запрос на слияние изменений из �
 Результат: Ветки были слиты. GitHub показал сообщение «Pull request successfully merged and closed».
 <img width="974" height="846" alt="image" src="https://github.com/user-attachments/assets/c870f89a-8eca-497b-bc57-65821175a088" />
 <img width="974" height="201" alt="image" src="https://github.com/user-attachments/assets/7f9a02a1-8a44-437f-b290-ec61d3b5006d" />
-<img width="974" height="806" alt="image" src="https://github.com/user-attachments/assets/531b413d-3e7b-4fbd-a4a1-32e2406d2cab" />
 <img width="974" height="846" alt="image" src="https://github.com/user-attachments/assets/39e99dc9-8d21-43f4-a107-03cc0f003d32" />
+<img width="974" height="806" alt="image" src="https://github.com/user-attachments/assets/531b413d-3e7b-4fbd-a4a1-32e2406d2cab" />
 <img width="974" height="298" alt="image" src="https://github.com/user-attachments/assets/d7392aaa-4417-4ecd-8f75-6532277ed939" />
 
 На рисунке видна лента сохранений (коммитов) с сообщениями, которые были написаны при сохранении изменений. Это позволяет отследить историю разработки проекта и увидеть, какие файлы были изменены.
