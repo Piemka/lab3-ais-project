@@ -33,7 +33,8 @@ class ShopDatabase:
 
     # UPDATE (Обновление)
     def update_price(self, product_id, new_price):
-        self.cursor.execute("UPDATE products SET price = ? WHERE id = ?", (new_price, product_id))
+        # ОШИБКА: перепутаны местами параметры в запросе
+        self.cursor.execute("UPDATE products SET price = ? WHERE id = ?", (product_id, new_price)) 
         self.conn.commit()
         return self.cursor.rowcount > 0
 
