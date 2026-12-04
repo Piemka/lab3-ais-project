@@ -1,5 +1,5 @@
 def greet():
-    return "Привет от участника 1!"
+    return "Привет от main!"
 
 if __name__ == "__main__":
     print(greet())
