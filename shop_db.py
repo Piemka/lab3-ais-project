@@ -31,10 +31,9 @@ class ShopDatabase:
         self.cursor.execute("SELECT * FROM products WHERE title LIKE ?", ('%' + keyword + '%',))
         return self.cursor.fetchall()
 
-    # UPDATE (Обновление)
+  # UPDATE (Обновление)
     def update_price(self, product_id, new_price):
-        # ОШИБКА: перепутаны местами параметры в запросе
-        self.cursor.execute("UPDATE products SET price = ? WHERE id = ?", (product_id, new_price)) 
+        self.cursor.execute("UPDATE products SET price = ? WHERE id = ?", (new_price, product_id))
         self.conn.commit()
         return self.cursor.rowcount > 0
 
